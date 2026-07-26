@@ -1,0 +1,16 @@
+Cron hit at 2025-12-04 13:10:04
+Event 1: 1 volunteer(s) marked absent.
+Event 2: 0 volunteer(s) marked absent.
+✅ 2 event(s) marked as finished.
+✅ 1 volunteer(s) marked as absent.
+
+Cron hit at 2025-12-07 17:00:06
+Event 4: 5 volunteer(s) marked absent.
+✅ 1 event(s) marked as finished.
+✅ 5 volunteer(s) marked as absent.
+
+Cron hit at 2025-12-11 21:00:11
+Event 7: 1 volunteer(s) marked absent.
+✅ 1 event(s) marked as finished.
+✅ 1 volunteer(s) marked as absent.
+
